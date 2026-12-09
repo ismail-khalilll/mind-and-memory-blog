@@ -346,12 +346,20 @@ figcaption {
 /* Photo headers: the picture sits behind the heading under a light paper wash. */
 .photo-hero,
 .photo-head {
-  background:
-    linear-gradient(rgba(246, 242, 234, 0.84), rgba(246, 242, 234, 0.93)),
-    url("/images/hero-city.jpg") center / cover no-repeat;
+  background: url("/images/hero-city.jpg") center / cover no-repeat;
 }
 .photo-hero .hero__grid { grid-template-columns: 1fr; max-width: 46rem; }
-.photo-hero h1, .photo-head h1 { text-shadow: 0 1px 14px rgba(246, 242, 234, 0.9); }
+.photo-hero .eyebrow, .photo-hero h1, .photo-hero p.lede,
+.photo-head .eyebrow, .photo-head h1, .photo-head .dek {
+  background: rgba(246, 242, 234, 0.94);
+  padding: 0.3rem 0.75rem;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.photo-head .byline {
+  background: rgba(246, 242, 234, 0.94);
+  padding: 1rem 0.75rem;
+}
 
 /* Embedded videos, sized to 16:9. */
 .video-block { margin: 2.5rem 0; }
