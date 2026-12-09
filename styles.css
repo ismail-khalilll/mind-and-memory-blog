@@ -347,7 +347,7 @@ figcaption {
 .photo-banner {
   width: 100%;
   height: clamp(200px, 36vw, 440px);
-  background: url("/images/hero-city.jpg") center / contain no-repeat #1e2e3b;
+  background: url("/images/hero-city.jpg") center 25% / cover no-repeat;
 }
 
 /* Embedded videos, sized to 16:9. */
